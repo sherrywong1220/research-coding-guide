@@ -14,8 +14,10 @@ metadata:
 A report of the defects that a change introduces, each verified against the code, in the format
 of `guides/review.md` (Reporting findings). If there are none, the report says "No new findings".
 
-Paths `CORE.md` and `guides/...` in this file are in the shared guide directory,
-`~/Documents/Agents/research-coding-guide/`.
+Paths `CORE.md` and `guides/...` in this file are relative to the root of the shared guide: in a
+project, `.research-coding-guide/` at the project root. If the project has none, use the repository
+that contains this skill: `realpath <directory of this skill>/../..` (it resolves the install
+symlink).
 
 ## Acceptance criteria
 

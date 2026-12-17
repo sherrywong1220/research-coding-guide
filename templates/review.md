@@ -1,6 +1,6 @@
 # Review concerns of <project name>
 
-<!-- Template from ~/Documents/Agents/research-coding-guide/templates/review.md.
+<!-- Template from templates/review.md of the research coding guide.
      Copy to agent_docs/review.md in the project. The research-code-review skill reads this file
      together with the shared guides/review.md; where they differ, this file wins.
      Add a concern when a recorded incident supports it. Remove a concern when a check in code

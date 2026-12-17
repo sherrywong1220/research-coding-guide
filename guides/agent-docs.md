@@ -9,7 +9,7 @@ repositories (`AGENTS.md` at the root and next to the code, `CLAUDE.md` stubs).
 
 | Layer | File | Loaded |
 |---|---|---|
-| Shared rules | `~/Documents/Agents/research-coding-guide/CORE.md` | every task, through the project `AGENTS.md` |
+| Shared rules | `<project>/.research-coding-guide/CORE.md`, the guide inside the project | every task, through the project `AGENTS.md` |
 | Project | `<project>/AGENTS.md`, from `templates/AGENTS.md` | every task |
 | Area | `<dir>/AGENTS.md` next to the code (a module, the experiment scripts, a fork) | when an agent works in that directory |
 | Boundaries | `<dir>/ARCHITECTURE.md`: a table of components, what each owns, and what each must not know | before a change that moves a role or a boundary |

@@ -1,16 +1,17 @@
 # <Project name> — Agent Guide
 
-<!-- Template from ~/Documents/Agents/research-coding-guide/templates/AGENTS.md.
+<!-- Template from templates/AGENTS.md of the research coding guide.
      Fill every <...> and delete sections that do not apply. Put a CLAUDE.md next to this file:
-     copy templates/CLAUDE.md (one import line for this file). -->
+     copy templates/CLAUDE.md (one import line for this file). The guide must be at
+     .research-coding-guide/ in the project root (see the guide's README). -->
 
 ## Shared rules
 
-This project follows the shared research coding guide. Read
-`~/Documents/Agents/research-coding-guide/CORE.md` before any task. Where this file differs from it,
-this file wins.
+This project follows the shared research coding guide, which is at `.research-coding-guide/` in the
+project root. Read `.research-coding-guide/CORE.md` before any task. Where this file differs from
+it, this file wins.
 
-@~/Documents/Agents/research-coding-guide/CORE.md
+@.research-coding-guide/CORE.md
 
 ## Project
 

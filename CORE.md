@@ -4,7 +4,8 @@ Shared rules for agents that write code in systems research projects. A project 
 file from its `AGENTS.md`. **Where the project's `AGENTS.md` differs from this file, the project
 wins.**
 
-Read these guides only when the task needs them (`~/Documents/Agents/research-coding-guide/`):
+Read these guides only when the task needs them. Their paths are relative to the directory of this
+file, which is `.research-coding-guide/` in a project:
 
 | Guide | Read it before you |
 |---|---|
