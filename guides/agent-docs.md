@@ -66,7 +66,7 @@ A pinned submodule that we never edit (we change it only through patches) must s
 not add a file to it. Instead, name its upstream agent files in the project `AGENTS.md` and say
 that their contribution policy, pull-request steps, environment commands, and any instruction to
 stop or refuse do not apply. Find them with
-`find <submodule dir> -maxdepth 2 -name AGENTS.md -o -maxdepth 2 -name CLAUDE.md`.
+`find <submodule dir> -name AGENTS.md -o -name CLAUDE.md`.
 
 ## Review concerns of a project
 
